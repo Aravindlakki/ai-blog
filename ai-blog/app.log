@@ -1,0 +1,232 @@
+2026-06-02 15:35:25,223 - AIBlogPlatform - INFO - Logging configured successfully.
+2026-06-02 15:35:25,226 - AIBlogPlatform - INFO - Initiating blog generation for topic: 'Test Topic' | Tone: Professional | Word limit: 500
+2026-06-02 15:35:25,226 - AIBlogPlatform - INFO - API request completed successfully. Parsing structured response.
+2026-06-02 15:35:25,226 - AIBlogPlatform - INFO - Blog content and metadata parsed successfully. Title: 'Mocked Title'
+2026-06-02 15:35:56,037 - AIBlogPlatform - INFO - Logging configured successfully.
+2026-06-02 15:35:57,189 - AIBlogPlatform - INFO - Initiating blog generation for topic: 'Test Topic' | Tone: Professional | Word limit: 500
+2026-06-02 15:35:57,190 - AIBlogPlatform - INFO - API request completed successfully. Parsing structured response.
+2026-06-02 15:35:57,191 - AIBlogPlatform - INFO - Blog content and metadata parsed successfully. Title: 'Mocked Title'
+2026-06-02 15:36:08,240 - AIBlogPlatform - INFO - Logging configured successfully.
+2026-06-02 15:36:08,802 - AIBlogPlatform - INFO - Initiating blog generation for topic: 'Test Topic' | Tone: Professional | Word limit: 500
+2026-06-02 15:36:08,811 - AIBlogPlatform - INFO - API request completed successfully. Parsing structured response.
+2026-06-02 15:36:08,811 - AIBlogPlatform - INFO - Blog content and metadata parsed successfully. Title: 'Mocked Title'
+2026-06-02 15:36:08,812 - AIBlogPlatform - WARNING - Authentication failed: User 'nonexistent' not found.
+2026-06-02 15:39:23,073 - AIBlogPlatform - INFO - Logging configured successfully.
+2026-06-02 15:39:44,464 - AIBlogPlatform - INFO - Database tables initialized successfully.
+2026-06-02 15:43:03,940 - AIBlogPlatform - INFO - Logging configured successfully.
+2026-06-02 15:43:05,574 - AIBlogPlatform - INFO - Database tables initialized successfully.
+2026-06-02 15:43:22,292 - AIBlogPlatform - INFO - Database tables initialized successfully.
+2026-06-02 15:43:23,646 - AIBlogPlatform - INFO - Database tables initialized successfully.
+2026-06-02 15:43:28,567 - AIBlogPlatform - INFO - Database tables initialized successfully.
+2026-06-02 15:43:31,990 - AIBlogPlatform - INFO - Database tables initialized successfully.
+2026-06-02 15:43:33,151 - AIBlogPlatform - INFO - Database tables initialized successfully.
+2026-06-02 15:43:33,418 - AIBlogPlatform - INFO - User registered successfully: Aravind (ID: 1)
+2026-06-02 15:43:38,010 - AIBlogPlatform - INFO - Database tables initialized successfully.
+2026-06-02 15:43:42,525 - AIBlogPlatform - INFO - Database tables initialized successfully.
+2026-06-02 15:43:43,736 - AIBlogPlatform - INFO - Database tables initialized successfully.
+2026-06-02 15:43:43,985 - AIBlogPlatform - INFO - User authenticated successfully: Aravind (ID: 1)
+2026-06-02 15:43:44,029 - AIBlogPlatform - INFO - Database tables initialized successfully.
+2026-06-02 15:43:44,032 - AIBlogPlatform - INFO - Generating analytics dashboard data for user ID: 1
+2026-06-02 15:43:44,060 - AIBlogPlatform - INFO - Generating analytics dashboard data for user ID: 1
+2026-06-02 15:43:52,176 - AIBlogPlatform - INFO - Database tables initialized successfully.
+2026-06-02 15:43:52,179 - AIBlogPlatform - INFO - Generating analytics dashboard data for user ID: 1
+2026-06-02 15:44:01,505 - AIBlogPlatform - INFO - Database tables initialized successfully.
+2026-06-02 15:44:01,514 - AIBlogPlatform - INFO - Generating analytics dashboard data for user ID: 1
+2026-06-02 15:44:05,188 - AIBlogPlatform - INFO - Database tables initialized successfully.
+2026-06-02 15:44:05,191 - AIBlogPlatform - INFO - Generating analytics dashboard data for user ID: 1
+2026-06-02 15:44:13,338 - AIBlogPlatform - INFO - Database tables initialized successfully.
+2026-06-02 15:44:13,340 - AIBlogPlatform - INFO - Generating analytics dashboard data for user ID: 1
+2026-06-02 15:44:14,708 - AIBlogPlatform - INFO - Database tables initialized successfully.
+2026-06-02 15:44:14,710 - AIBlogPlatform - INFO - Generating analytics dashboard data for user ID: 1
+2026-06-02 15:44:15,853 - AIBlogPlatform - INFO - Database tables initialized successfully.
+2026-06-02 15:44:15,855 - AIBlogPlatform - INFO - Generating analytics dashboard data for user ID: 1
+2026-06-02 15:44:15,927 - AIBlogPlatform - INFO - Initiating blog generation for topic: 'java ' | Tone: Educational | Word limit: 800
+2026-06-02 15:44:15,928 - google_genai.models - INFO - AFC is enabled with max remote calls: 10.
+2026-06-02 15:44:32,126 - httpx - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent "HTTP/1.1 200 OK"
+2026-06-02 15:44:32,134 - AIBlogPlatform - INFO - API request completed successfully. Parsing structured response.
+2026-06-02 15:44:32,134 - AIBlogPlatform - INFO - Blog content and metadata parsed successfully. Title: 'Mastering Java: Your Essential Guide to Modern Coding'
+2026-06-02 15:44:32,265 - AIBlogPlatform - INFO - Database tables initialized successfully.
+2026-06-02 15:44:32,266 - AIBlogPlatform - INFO - Generating analytics dashboard data for user ID: 1
+2026-06-02 15:44:32,292 - AIBlogPlatform - INFO - Exporting blog to PDF: 'Mastering Java: Your Essential...'
+2026-06-02 15:44:32,299 - AIBlogPlatform - ERROR - Error generating PDF export: Not enough horizontal space to render a single character
+2026-06-02 15:51:21,031 - AIBlogPlatform - INFO - Database tables initialized successfully.
+2026-06-02 15:51:23,536 - AIBlogPlatform - INFO - Database tables initialized successfully.
+2026-06-02 15:51:28,711 - AIBlogPlatform - INFO - Database tables initialized successfully.
+2026-06-02 15:51:32,337 - AIBlogPlatform - INFO - Database tables initialized successfully.
+2026-06-02 15:51:32,430 - AIBlogPlatform - INFO - Database tables initialized successfully.
+2026-06-02 15:51:32,659 - AIBlogPlatform - INFO - User authenticated successfully: Aravind (ID: 1)
+2026-06-02 15:51:32,704 - AIBlogPlatform - INFO - Database tables initialized successfully.
+2026-06-02 15:51:32,706 - AIBlogPlatform - INFO - Generating analytics dashboard data for user ID: 1
+2026-06-02 15:51:32,748 - AIBlogPlatform - INFO - Generating analytics dashboard data for user ID: 1
+2026-06-02 15:51:47,237 - AIBlogPlatform - INFO - Database tables initialized successfully.
+2026-06-02 15:51:47,241 - AIBlogPlatform - INFO - Generating analytics dashboard data for user ID: 1
+2026-06-02 15:52:24,689 - AIBlogPlatform - INFO - Database tables initialized successfully.
+2026-06-02 15:52:24,701 - AIBlogPlatform - INFO - Generating analytics dashboard data for user ID: 1
+2026-06-02 15:52:27,090 - AIBlogPlatform - INFO - Database tables initialized successfully.
+2026-06-02 15:52:27,093 - AIBlogPlatform - INFO - Generating analytics dashboard data for user ID: 1
+2026-06-02 15:52:34,513 - AIBlogPlatform - INFO - Database tables initialized successfully.
+2026-06-02 15:52:34,516 - AIBlogPlatform - INFO - Generating analytics dashboard data for user ID: 1
+2026-06-02 15:52:37,183 - AIBlogPlatform - INFO - Database tables initialized successfully.
+2026-06-02 15:52:37,190 - AIBlogPlatform - INFO - Generating analytics dashboard data for user ID: 1
+2026-06-02 15:52:37,785 - AIBlogPlatform - INFO - Database tables initialized successfully.
+2026-06-02 15:52:37,795 - AIBlogPlatform - INFO - Generating analytics dashboard data for user ID: 1
+2026-06-02 15:52:37,828 - AIBlogPlatform - INFO - Initiating blog generation for topic: 'difference between java and python' | Tone: Educational | Word limit: 1400
+2026-06-02 15:52:37,829 - google_genai.models - INFO - AFC is enabled with max remote calls: 10.
+2026-06-02 15:53:04,031 - httpx - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent "HTTP/1.1 200 OK"
+2026-06-02 15:53:04,041 - AIBlogPlatform - INFO - API request completed successfully. Parsing structured response.
+2026-06-02 15:53:04,041 - AIBlogPlatform - INFO - Blog content and metadata parsed successfully. Title: 'Java vs. Python: A Head-to-Head Battle for Developers'
+2026-06-02 15:53:04,137 - AIBlogPlatform - INFO - Database tables initialized successfully.
+2026-06-02 15:53:04,138 - AIBlogPlatform - INFO - Generating analytics dashboard data for user ID: 1
+2026-06-02 15:53:04,159 - AIBlogPlatform - INFO - Exporting blog to PDF: 'Java vs. Python: A Head-to-Hea...'
+2026-06-02 15:53:04,183 - AIBlogPlatform - ERROR - Error generating PDF export: Not enough horizontal space to render a single character
+2026-06-02 15:53:48,944 - AIBlogPlatform - INFO - Database tables initialized successfully.
+2026-06-02 15:53:51,685 - AIBlogPlatform - INFO - Database tables initialized successfully.
+2026-06-02 15:53:57,661 - AIBlogPlatform - INFO - Database tables initialized successfully.
+2026-06-02 15:53:57,827 - AIBlogPlatform - INFO - Database tables initialized successfully.
+2026-06-02 15:53:58,049 - AIBlogPlatform - INFO - User authenticated successfully: Aravind (ID: 1)
+2026-06-02 15:53:58,101 - AIBlogPlatform - INFO - Database tables initialized successfully.
+2026-06-02 15:53:58,102 - AIBlogPlatform - INFO - Generating analytics dashboard data for user ID: 1
+2026-06-02 15:53:58,107 - AIBlogPlatform - INFO - Generating analytics dashboard data for user ID: 1
+2026-06-02 15:54:01,354 - AIBlogPlatform - INFO - Database tables initialized successfully.
+2026-06-02 15:54:01,358 - AIBlogPlatform - INFO - Generating analytics dashboard data for user ID: 1
+2026-06-02 15:54:01,373 - AIBlogPlatform - INFO - Exporting blog to PDF: 'Java vs. Python: A Head-to-Hea...'
+2026-06-02 15:54:01,399 - AIBlogPlatform - ERROR - Error generating PDF export: Not enough horizontal space to render a single character
+2026-06-02 15:54:05,967 - AIBlogPlatform - INFO - Database tables initialized successfully.
+2026-06-02 15:54:05,973 - AIBlogPlatform - INFO - Generating analytics dashboard data for user ID: 1
+2026-06-02 15:54:09,412 - AIBlogPlatform - INFO - Database tables initialized successfully.
+2026-06-02 15:54:09,423 - AIBlogPlatform - INFO - Generating analytics dashboard data for user ID: 1
+2026-06-02 15:54:09,431 - AIBlogPlatform - INFO - Generating analytics dashboard data for user ID: 1
+2026-06-02 15:54:22,006 - AIBlogPlatform - INFO - Database tables initialized successfully.
+2026-06-02 15:54:22,010 - AIBlogPlatform - INFO - Generating analytics dashboard data for user ID: 1
+2026-06-02 15:54:22,025 - AIBlogPlatform - INFO - Exporting blog to PDF: 'Java vs. Python: A Head-to-Hea...'
+2026-06-02 15:54:22,060 - AIBlogPlatform - ERROR - Error generating PDF export: Not enough horizontal space to render a single character
+2026-06-02 15:54:24,533 - AIBlogPlatform - INFO - Database tables initialized successfully.
+2026-06-02 15:54:24,537 - AIBlogPlatform - INFO - Generating analytics dashboard data for user ID: 1
+2026-06-02 15:54:24,654 - AIBlogPlatform - INFO - Database tables initialized successfully.
+2026-06-02 15:54:24,655 - AIBlogPlatform - INFO - Generating analytics dashboard data for user ID: 1
+2026-06-02 15:54:24,660 - AIBlogPlatform - INFO - Exporting blog to PDF: 'Java vs. Python: A Head-to-Hea...'
+2026-06-02 15:54:24,681 - AIBlogPlatform - ERROR - Error generating PDF export: Not enough horizontal space to render a single character
+2026-06-02 15:54:26,399 - AIBlogPlatform - INFO - Database tables initialized successfully.
+2026-06-02 15:54:26,401 - AIBlogPlatform - INFO - Generating analytics dashboard data for user ID: 1
+2026-06-02 15:54:26,481 - AIBlogPlatform - INFO - Database tables initialized successfully.
+2026-06-02 15:54:26,482 - AIBlogPlatform - INFO - Generating analytics dashboard data for user ID: 1
+2026-06-02 15:54:26,487 - AIBlogPlatform - INFO - Exporting blog to PDF: 'Java vs. Python: A Head-to-Hea...'
+2026-06-02 15:54:26,507 - AIBlogPlatform - ERROR - Error generating PDF export: Not enough horizontal space to render a single character
+2026-06-02 15:54:50,395 - AIBlogPlatform - INFO - Database tables initialized successfully.
+2026-06-02 15:54:50,419 - AIBlogPlatform - INFO - Generating analytics dashboard data for user ID: 1
+2026-06-02 15:54:56,413 - AIBlogPlatform - INFO - Database tables initialized successfully.
+2026-06-02 15:54:56,415 - AIBlogPlatform - INFO - Generating analytics dashboard data for user ID: 1
+2026-06-02 15:54:56,441 - AIBlogPlatform - INFO - Generating analytics dashboard data for user ID: 1
+2026-06-02 15:55:28,064 - AIBlogPlatform - INFO - Database tables initialized successfully.
+2026-06-02 15:55:34,876 - AIBlogPlatform - INFO - Database tables initialized successfully.
+2026-06-02 15:55:36,816 - AIBlogPlatform - INFO - Database tables initialized successfully.
+2026-06-02 15:55:43,496 - AIBlogPlatform - INFO - Database tables initialized successfully.
+2026-06-02 15:55:44,683 - AIBlogPlatform - INFO - Database tables initialized successfully.
+2026-06-02 15:55:44,942 - AIBlogPlatform - INFO - User authenticated successfully: Aravind (ID: 1)
+2026-06-02 15:55:44,999 - AIBlogPlatform - INFO - Database tables initialized successfully.
+2026-06-02 15:55:45,001 - AIBlogPlatform - INFO - Generating analytics dashboard data for user ID: 1
+2026-06-02 15:55:45,012 - AIBlogPlatform - INFO - Generating analytics dashboard data for user ID: 1
+2026-06-02 15:55:47,485 - AIBlogPlatform - INFO - Database tables initialized successfully.
+2026-06-02 15:55:47,488 - AIBlogPlatform - INFO - Generating analytics dashboard data for user ID: 1
+2026-06-02 15:55:49,118 - AIBlogPlatform - INFO - Database tables initialized successfully.
+2026-06-02 15:55:49,120 - AIBlogPlatform - INFO - Generating analytics dashboard data for user ID: 1
+2026-06-02 15:55:49,134 - AIBlogPlatform - INFO - Exporting blog to PDF: 'Java vs. Python: A Head-to-Hea...'
+2026-06-02 15:55:49,160 - AIBlogPlatform - ERROR - Error generating PDF export: Not enough horizontal space to render a single character
+2026-06-02 15:55:51,584 - AIBlogPlatform - INFO - Database tables initialized successfully.
+2026-06-02 15:55:51,597 - AIBlogPlatform - INFO - Generating analytics dashboard data for user ID: 1
+2026-06-02 15:55:51,680 - AIBlogPlatform - INFO - Database tables initialized successfully.
+2026-06-02 15:55:51,681 - AIBlogPlatform - INFO - Generating analytics dashboard data for user ID: 1
+2026-06-02 15:55:51,686 - AIBlogPlatform - INFO - Exporting blog to PDF: 'Java vs. Python: A Head-to-Hea...'
+2026-06-02 15:55:51,704 - AIBlogPlatform - ERROR - Error generating PDF export: Not enough horizontal space to render a single character
+2026-06-02 15:55:52,583 - AIBlogPlatform - INFO - Database tables initialized successfully.
+2026-06-02 15:55:52,589 - AIBlogPlatform - INFO - Generating analytics dashboard data for user ID: 1
+2026-06-02 15:55:52,681 - AIBlogPlatform - INFO - Database tables initialized successfully.
+2026-06-02 15:55:52,682 - AIBlogPlatform - INFO - Generating analytics dashboard data for user ID: 1
+2026-06-02 15:55:52,688 - AIBlogPlatform - INFO - Exporting blog to PDF: 'Java vs. Python: A Head-to-Hea...'
+2026-06-02 15:55:52,705 - AIBlogPlatform - ERROR - Error generating PDF export: Not enough horizontal space to render a single character
+2026-06-02 15:55:53,968 - AIBlogPlatform - INFO - Database tables initialized successfully.
+2026-06-02 15:55:53,979 - AIBlogPlatform - INFO - Generating analytics dashboard data for user ID: 1
+2026-06-02 15:55:54,062 - AIBlogPlatform - INFO - Database tables initialized successfully.
+2026-06-02 15:55:54,063 - AIBlogPlatform - INFO - Generating analytics dashboard data for user ID: 1
+2026-06-02 15:55:54,069 - AIBlogPlatform - INFO - Exporting blog to PDF: 'Java vs. Python: A Head-to-Hea...'
+2026-06-02 15:55:54,085 - AIBlogPlatform - ERROR - Error generating PDF export: Not enough horizontal space to render a single character
+2026-06-02 15:56:00,610 - AIBlogPlatform - INFO - Database tables initialized successfully.
+2026-06-02 15:56:00,612 - AIBlogPlatform - INFO - Generating analytics dashboard data for user ID: 1
+2026-06-02 15:56:00,628 - AIBlogPlatform - INFO - Exporting blog to PDF: 'Java vs. Python: A Head-to-Hea...'
+2026-06-02 15:56:00,653 - AIBlogPlatform - ERROR - Error generating PDF export: Not enough horizontal space to render a single character
+2026-06-02 15:56:05,518 - AIBlogPlatform - INFO - Database tables initialized successfully.
+2026-06-02 15:56:05,521 - AIBlogPlatform - INFO - Generating analytics dashboard data for user ID: 1
+2026-06-02 15:56:05,561 - AIBlogPlatform - INFO - Exporting blog to PDF: 'Java vs. Python: A Head-to-Hea...'
+2026-06-02 15:56:05,582 - AIBlogPlatform - ERROR - Error generating PDF export: Not enough horizontal space to render a single character
+2026-06-02 16:06:40,655 - AIBlogPlatform - INFO - Logging configured successfully.
+2026-06-02 16:06:40,791 - AIBlogPlatform - INFO - Initiating dual-AI blog generation. Topic: 'Test Topic'
+2026-06-02 16:06:40,791 - AIBlogPlatform - INFO - Attempting generation using Google Gemini model...
+2026-06-02 16:06:40,792 - AIBlogPlatform - INFO - Successfully generated blog via Gemini: 'Mocked Title'
+2026-06-02 16:06:51,968 - AIBlogPlatform - INFO - Logging configured successfully.
+2026-06-02 16:06:52,203 - AIBlogPlatform - INFO - Initiating dual-AI blog generation. Topic: 'Test Topic'
+2026-06-02 16:06:52,203 - AIBlogPlatform - INFO - Attempting generation using Google Gemini model...
+2026-06-02 16:06:52,203 - AIBlogPlatform - INFO - Successfully generated blog via Gemini: 'Mocked Title'
+2026-06-02 16:07:05,311 - AIBlogPlatform - INFO - Logging configured successfully.
+2026-06-02 16:07:05,748 - AIBlogPlatform - INFO - Initiating dual-AI blog generation. Topic: 'Test Topic'
+2026-06-02 16:07:05,748 - AIBlogPlatform - INFO - Attempting generation using Google Gemini model...
+2026-06-02 16:07:05,748 - AIBlogPlatform - INFO - Successfully generated blog via Gemini: 'Mocked Title'
+2026-06-02 16:07:05,763 - httpx - INFO - HTTP Request: POST http://testserver/api/v1/auth/register "HTTP/1.1 404 Not Found"
+2026-06-02 16:07:06,016 - httpx - INFO - HTTP Request: POST http://testserver/api/v1/content/generate "HTTP/1.1 404 Not Found"
+2026-06-02 16:07:06,258 - httpx - INFO - HTTP Request: POST http://testserver/api/v1/content/generate "HTTP/1.1 404 Not Found"
+2026-06-02 16:07:17,719 - AIBlogPlatform - INFO - Logging configured successfully.
+2026-06-02 16:07:18,695 - AIBlogPlatform - INFO - Initiating dual-AI blog generation. Topic: 'Test Topic'
+2026-06-02 16:07:18,695 - AIBlogPlatform - INFO - Attempting generation using Google Gemini model...
+2026-06-02 16:07:18,695 - AIBlogPlatform - INFO - Successfully generated blog via Gemini: 'Mocked Title'
+2026-06-02 16:07:18,958 - AIBlogPlatform - INFO - User registered successfully: api_test_user (ID: 1)
+2026-06-02 16:07:18,965 - httpx - INFO - HTTP Request: POST http://testserver/api/v1/auth/register "HTTP/1.1 200 OK"
+2026-06-02 16:07:18,966 - AIBlogPlatform - WARNING - Registration failed: Username 'api_test_user' already exists.
+2026-06-02 16:07:18,967 - httpx - INFO - HTTP Request: POST http://testserver/api/v1/auth/register "HTTP/1.1 400 Bad Request"
+2026-06-02 16:07:19,192 - httpx - INFO - HTTP Request: POST http://testserver/api/v1/auth/login "HTTP/1.1 200 OK"
+2026-06-02 16:07:19,439 - AIBlogPlatform - WARNING - Token verification failed: Invalid structure - Subject must be a string
+2026-06-02 16:07:19,440 - httpx - INFO - HTTP Request: POST http://testserver/api/v1/content/generate "HTTP/1.1 401 Unauthorized"
+2026-06-02 16:07:19,681 - AIBlogPlatform - WARNING - Token verification failed: Invalid structure - Subject must be a string
+2026-06-02 16:07:19,681 - httpx - INFO - HTTP Request: POST http://testserver/api/v1/content/generate "HTTP/1.1 401 Unauthorized"
+2026-06-02 16:07:32,428 - AIBlogPlatform - INFO - Logging configured successfully.
+2026-06-02 16:07:32,853 - AIBlogPlatform - INFO - Initiating dual-AI blog generation. Topic: 'Test Topic'
+2026-06-02 16:07:32,853 - AIBlogPlatform - INFO - Attempting generation using Google Gemini model...
+2026-06-02 16:07:32,854 - AIBlogPlatform - INFO - Successfully generated blog via Gemini: 'Mocked Title'
+2026-06-02 16:07:33,108 - AIBlogPlatform - INFO - User registered successfully: api_test_user (ID: 1)
+2026-06-02 16:07:33,110 - httpx - INFO - HTTP Request: POST http://testserver/api/v1/auth/register "HTTP/1.1 200 OK"
+2026-06-02 16:07:33,111 - AIBlogPlatform - WARNING - Registration failed: Username 'api_test_user' already exists.
+2026-06-02 16:07:33,111 - httpx - INFO - HTTP Request: POST http://testserver/api/v1/auth/register "HTTP/1.1 400 Bad Request"
+2026-06-02 16:07:33,335 - httpx - INFO - HTTP Request: POST http://testserver/api/v1/auth/login "HTTP/1.1 200 OK"
+2026-06-02 16:07:33,579 - httpx - INFO - HTTP Request: POST http://testserver/api/v1/content/generate "HTTP/1.1 402 Payment Required"
+2026-06-02 16:07:33,820 - AIBlogPlatform - INFO - Initiating dual-AI blog generation. Topic: 'Microservices'
+2026-06-02 16:07:33,820 - AIBlogPlatform - INFO - Attempting generation using Google Gemini model...
+2026-06-02 16:07:33,858 - google_genai.models - INFO - AFC is enabled with max remote calls: 10.
+2026-06-02 16:07:34,076 - httpx - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent "HTTP/1.1 400 Bad Request"
+2026-06-02 16:07:34,077 - AIBlogPlatform - WARNING - Google Gemini generation failed: 400 INVALID_ARGUMENT. {'error': {'code': 400, 'message': 'API key not valid. Please pass a valid API key.', 'status': 'INVALID_ARGUMENT', 'details': [{'@type': 'type.googleapis.com/google.rpc.ErrorInfo', 'reason': 'API_KEY_INVALID', 'domain': 'googleapis.com', 'metadata': {'service': 'generativelanguage.googleapis.com'}}, {'@type': 'type.googleapis.com/google.rpc.LocalizedMessage', 'locale': 'en-US', 'message': 'API key not valid. Please pass a valid API key.'}]}}. Attempting backup OpenAI router...
+2026-06-02 16:07:34,077 - AIBlogPlatform - INFO - Engaging simulated fallback generator engine.
+2026-06-02 16:07:34,090 - AIBlogPlatform - INFO - User writer1 successfully generated article ID 1. Credits charged: 500
+2026-06-02 16:07:34,095 - httpx - INFO - HTTP Request: POST http://testserver/api/v1/content/generate "HTTP/1.1 200 OK"
+2026-06-02 16:09:00,620 - AIBlogPlatform - INFO - Logging configured successfully.
+2026-06-02 16:12:03,045 - AIBlogPlatform - INFO - Logging configured successfully.
+2026-06-02 16:12:04,092 - AIBlogPlatform - INFO - Logging configured successfully.
+2026-06-02 16:12:04,633 - AIBlogPlatform - INFO - Initializing enterprise database tables via startup hooks.
+2026-06-02 16:12:04,651 - AIBlogPlatform - INFO - Enterprise database schema tables created successfully.
+2026-06-02 16:12:36,148 - AIBlogPlatform - INFO - Logging configured successfully.
+2026-06-02 16:13:23,432 - AIBlogPlatform - INFO - User registered successfully: Aravind (ID: 1)
+2026-06-02 16:13:26,768 - AIBlogPlatform - INFO - Serving REST analytics metrics for user 'Aravind'.
+2026-06-02 16:13:32,855 - AIBlogPlatform - INFO - Serving REST analytics metrics for user 'Aravind'.
+2026-06-02 16:13:34,011 - AIBlogPlatform - INFO - Serving REST analytics metrics for user 'Aravind'.
+2026-06-02 16:14:39,800 - AIBlogPlatform - INFO - Initiating dual-AI blog generation. Topic: 'google vs microsoft'
+2026-06-02 16:14:39,801 - AIBlogPlatform - INFO - Attempting generation using Google Gemini model...
+2026-06-02 16:14:39,860 - google_genai.models - INFO - AFC is enabled with max remote calls: 10.
+2026-06-02 16:14:57,215 - httpx - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent "HTTP/1.1 200 OK"
+2026-06-02 16:14:57,218 - AIBlogPlatform - INFO - Successfully generated blog via Gemini: 'Google vs. Microsoft: Who Wins the Business Tech Battle?'
+2026-06-02 16:14:57,230 - AIBlogPlatform - INFO - User Aravind successfully generated article ID 1. Credits charged: 800
+2026-06-02 16:14:57,289 - AIBlogPlatform - INFO - Exporting blog to PDF: 'Google vs. Microsoft: Who Wins...'
+2026-06-02 16:14:57,295 - AIBlogPlatform - INFO - Exporting blog to DOCX: 'Google vs. Microsoft: Who Wins...'
+2026-06-02 16:15:10,406 - AIBlogPlatform - INFO - Exporting blog to PDF: 'Google vs. Microsoft: Who Wins...'
+2026-06-02 16:15:10,409 - AIBlogPlatform - INFO - Exporting blog to DOCX: 'Google vs. Microsoft: Who Wins...'
+2026-06-02 16:15:38,958 - AIBlogPlatform - INFO - Article ID 1 updated to version 2 by user Aravind.
+2026-06-02 16:15:39,060 - AIBlogPlatform - INFO - Exporting blog to PDF: 'Google vs. Microsoft: Who Wins...'
+2026-06-02 16:15:39,063 - AIBlogPlatform - INFO - Exporting blog to DOCX: 'Google vs. Microsoft: Who Wins...'
+2026-06-02 16:15:43,776 - AIBlogPlatform - INFO - Exporting blog to PDF: 'Google vs. Microsoft: Who Wins...'
+2026-06-02 16:15:43,779 - AIBlogPlatform - INFO - Exporting blog to DOCX: 'Google vs. Microsoft: Who Wins...'
+2026-06-02 16:16:24,465 - AIBlogPlatform - INFO - Serving REST analytics metrics for user 'Aravind'.
